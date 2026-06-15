@@ -1,0 +1,9 @@
+__pycache__/
+.env
+myenv/
+venv
+frontend/
+MusicChatBot/node_modules/
+.MusicChatBot/node_modules/
+node_modules/
+.node_modules/
